@@ -1,0 +1,99 @@
+{
+  "build_id": "20261213T121414Z-5aa8496",
+  "builder": "muse",
+  "built_at": "2026-12-13T12:34:05Z",
+  "content_dir": "webgl",
+  "files": [
+    {
+      "path": "Build/webgl.data",
+      "sha256": "4a73d48e170880f715a09b59d87f4784248c174a519626110442d906012259f9",
+      "size": 6955259
+    },
+    {
+      "path": "Build/webgl.framework.js",
+      "sha256": "580e34b756ceec4532de2baad5b65915937724ba3ccf21c210248b4f84229ce9",
+      "size": 432399
+    },
+    {
+      "path": "Build/webgl.loader.js",
+      "sha256": "d532f3324250a68cd563c61a08763f08e07fd3562d2ce8b37f4135666335249c",
+      "size": 26982
+    },
+    {
+      "path": "Build/webgl.wasm",
+      "sha256": "79486a6e1326c017638f6f24fa4f15a48aaf13c5da1eb0b44ad79bbebb750c8c",
+      "size": 37163646
+    },
+    {
+      "path": "TemplateData/MemoryProfiler.png",
+      "sha256": "0ce87be20d0c24ab6cb73b57de2004da261cc2a641e69319c6ae3fe11fc85483",
+      "size": 665
+    },
+    {
+      "path": "TemplateData/favicon.ico",
+      "sha256": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f",
+      "size": 2305
+    },
+    {
+      "path": "TemplateData/fullscreen-button.png",
+      "sha256": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9",
+      "size": 175
+    },
+    {
+      "path": "TemplateData/progress-bar-empty-dark.png",
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d",
+      "size": 96
+    },
+    {
+      "path": "TemplateData/progress-bar-empty-light.png",
+      "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be",
+      "size": 109
+    },
+    {
+      "path": "TemplateData/progress-bar-full-dark.png",
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62",
+      "size": 74
+    },
+    {
+      "path": "TemplateData/progress-bar-full-light.png",
+      "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87",
+      "size": 84
+    },
+    {
+      "path": "TemplateData/style.css",
+      "sha256": "8e3625e108a61dcd1d31303376d9e02d7bdc08921d254e8f4359b892b3825caa",
+      "size": 1448
+    },
+    {
+      "path": "TemplateData/unity-logo-dark.png",
+      "sha256": "c1b72d26c096487dabc948b54bc203f8dac7ed4e3f5733918798e858acb4b159",
+      "size": 3042
+    },
+    {
+      "path": "TemplateData/unity-logo-light.png",
+      "sha256": "002990aea0d946833cadc1519d5b7e50a4570bd537a0517dd79a59d3eec84da7",
+      "size": 3077
+    },
+    {
+      "path": "TemplateData/unity-logo-title-footer.png",
+      "sha256": "9e8b3bdb67c2446d16362fe59449d892100931dbbadfe6a9d923a4142b57a79f",
+      "size": 1151
+    },
+    {
+      "path": "TemplateData/webmemd-icon.png",
+      "sha256": "c56f5494640cedda273aad38d58e6ab9da625d5b3f4d875c0ff92c6192a569c2",
+      "size": 1670
+    },
+    {
+      "path": "index.html",
+      "sha256": "68dd919d97ab47cbc1f263a13842e206683ad7f307276f73ba7aa564a9b23102",
+      "size": 5576
+    }
+  ],
+  "schema": "repet.webgl-manifest/1",
+  "source": {
+    "commit": "5aa8496f680c297c709c41ade7aebef1180366fd",
+    "repository": "sst030164/cc-repet"
+  },
+  "unity_version": "6000.3.10f1"
+}
